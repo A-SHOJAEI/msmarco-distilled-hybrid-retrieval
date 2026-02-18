@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+artifacts/
+checkpoints/
+data/raw/
+data/processed/
+*.log
+.DS_Store
+_autopilot/

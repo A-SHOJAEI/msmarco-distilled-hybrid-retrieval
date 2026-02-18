@@ -1,0 +1,21 @@
+files:
+  - name: collectionandqueries
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/collectionandqueries.tar.gz
+    filename: collectionandqueries.tar.gz
+    expected_bytes: null
+    sha256: null
+  - name: train_triples
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/qidpidtriples.train.full.2.tsv.gz
+    filename: qidpidtriples.train.full.2.tsv.gz
+    expected_bytes: null
+    sha256: null
+  - name: top1000_dev
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/top1000.dev.tar.gz
+    filename: top1000.dev.tar.gz
+    expected_bytes: null
+    sha256: null
+  - name: qrels_dev
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/qrels.dev.tsv
+    filename: qrels.dev.tsv
+    expected_bytes: null
+    sha256: null
